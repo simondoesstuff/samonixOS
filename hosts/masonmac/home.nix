@@ -10,6 +10,7 @@
       signByDefault = true;
       format = "ssh";
     };
+    lfs.enable = true;
   };
 
   home.packages = with pkgs; [
