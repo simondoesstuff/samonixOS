@@ -56,7 +56,7 @@ in
         identitiesOnly = true;
       };
       "dclass" = {
-        hostname = "192.168.68.63";
+        hostname = "192.168.68.59";
         port = 22565;
       };
       "worldgov" = {
