@@ -16,6 +16,7 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
     sops-nix.url = "github:Mic92/sops-nix";
     nixarr.url = "github:rasmus-kirk/nixarr";
+    swarm.url = "git+ssh://git@github.com/apemallet/swarm.git?ref=refs/tags/v0.7.0";
 
     # following
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
@@ -23,6 +24,7 @@
     nixos-wsl.inputs.nixpkgs.follows = "nixpkgs";
     spicetify.inputs.nixpkgs.follows = "nixpkgs";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs-unstable";
+    swarm.inputs.nixpkgs.follows = "nixpkgs-unstable";
   };
 
   outputs =

@@ -185,6 +185,7 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "sops-nix": "sops-nix",
         "spicetify": "spicetify",
+        "swarm": "swarm",
         "systems": "systems_2",
         "treefmt-nix": "treefmt-nix_2"
       }
@@ -228,6 +229,27 @@
         "owner": "Gerg-L",
         "repo": "spicetify-nix",
         "type": "github"
+      }
+    },
+    "swarm": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796848733,
+        "narHash": "sha256-wuUD7QAKWFD8cF6iuGV4INS9TY2VbezAjulXRpW8dSc=",
+        "ref": "refs/tags/v0.7.0",
+        "rev": "2168e3bd7389c32dbd6feabe2da5a0f4d8bbb9a5",
+        "revCount": 420,
+        "type": "git",
+        "url": "ssh://git@github.com/apemallet/swarm.git"
+      },
+      "original": {
+        "ref": "refs/tags/v0.7.0",
+        "type": "git",
+        "url": "ssh://git@github.com/apemallet/swarm.git"
       }
     },
     "systems": {
