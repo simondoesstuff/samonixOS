@@ -15,7 +15,6 @@
     pkgs.watch
     pkgs.parallel
     pkgs.wget
-    # pkgs-unstable.claude-code
     pkgs.onefetch
   ]
   ++ lib.optional config.isLinux pkgs.ghostty;
